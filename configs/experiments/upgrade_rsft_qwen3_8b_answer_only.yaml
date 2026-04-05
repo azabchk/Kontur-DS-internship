@@ -1,0 +1,16 @@
+include:
+  - ../base/project.yaml
+  - ../data/countdown_main.yaml
+  - ../teacher/qwen3_8b.yaml
+  - ../train/strong_lora.yaml
+  - ../decode/multi_sample.yaml
+  - ../submit/default.yaml
+
+experiment:
+  name: upgrade_rsft_qwen3_8b_answer_only
+  track: rsft
+
+teacher:
+  num_return_sequences: 4
+  temperature: 0.7
+  top_p: 0.95

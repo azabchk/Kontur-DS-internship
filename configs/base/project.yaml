@@ -1,0 +1,20 @@
+project:
+  name: distillation-challenge-2026
+  seed: 20260402
+
+student:
+  model_id: google/gemma-3-1b-it
+  trust_remote_code: false
+
+prompts:
+  teacher_variant: answer_only_v1
+  student_variant: answer_only_v1
+  target_format: answer_only
+
+distill:
+  rsft_max_candidates_per_prompt: 4
+
+evaluation:
+  repeat_count: 2
+  max_std: 0.01
+  max_examples: 128

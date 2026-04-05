@@ -1,0 +1,26 @@
+train:
+  use_4bit: true
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  learning_rate: 2.0e-4
+  weight_decay: 0.01
+  warmup_ratio: 0.03
+  lr_scheduler_type: cosine
+  num_train_epochs: 1
+  max_steps: 40
+  logging_steps: 5
+  save_steps: 20
+  max_seq_length: 384
+  gradient_checkpointing: true
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+  resume_from_checkpoint:

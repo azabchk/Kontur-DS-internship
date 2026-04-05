@@ -1,0 +1,8 @@
+data:
+  hf_dataset: HuggingFaceTB/Countdown-Task-GOLD
+  hf_config: all
+  hf_split: train
+  val_fraction: 0.10
+  split_seed: 20260402
+  frozen_split_name: frozen_main_v1
+  source_limit:

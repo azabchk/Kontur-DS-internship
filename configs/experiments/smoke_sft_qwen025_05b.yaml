@@ -1,0 +1,19 @@
+include:
+  - ../base/project.yaml
+  - ../data/countdown_main.yaml
+  - ../teacher/qwen025_05b.yaml
+  - ../train/smoke_lora.yaml
+  - ../decode/greedy.yaml
+  - ../submit/default.yaml
+
+experiment:
+  name: smoke_sft_qwen025_05b
+  track: baseline_sft
+
+data:
+  source_limit: 64
+
+evaluation:
+  repeat_count: 1
+  max_examples: 8
+  max_std: 0.05

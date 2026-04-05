@@ -1,0 +1,55 @@
+[project]
+name = "distillation-challenge-2026"
+version = "0.1.0"
+description = "Competition-ready workspace for Kaggle Distillation Challenge 2026."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy>=1.26",
+  "packaging>=24.1",
+  "pandas>=2.2",
+  "pyarrow>=16.1",
+  "pyyaml>=6.0",
+  "requests>=2.32",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+train = [
+  "accelerate>=0.34",
+  "datasets>=2.20",
+  "huggingface_hub>=0.24",
+  "peft>=0.12",
+  "safetensors>=0.4",
+  "scikit-learn>=1.5",
+  "transformers>=4.53",
+  "trl>=0.10",
+]
+gpu = [
+  "bitsandbytes>=0.43",
+]
+notebooks = [
+  "ipykernel>=6.29",
+  "jupyterlab>=4.2",
+  "matplotlib>=3.9",
+  "seaborn>=0.13",
+]
+dev = [
+  "pytest>=8.3",
+  "pytest-cov>=5.0",
+  "ruff>=0.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.uv]
+package = false

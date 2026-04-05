@@ -1,0 +1,11 @@
+teacher:
+  model_id: meta-llama/Meta-Llama-3.1-8B-Instruct
+  source_split: train
+  source_limit:
+  batch_size: 2
+  max_new_tokens: 96
+  temperature: 0.0
+  top_p: 1.0
+  num_return_sequences: 1
+  use_4bit: true
+  trust_remote_code: false

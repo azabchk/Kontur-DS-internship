@@ -1,0 +1,15 @@
+include:
+  - ../base/project.yaml
+  - ../data/countdown_main.yaml
+  - ../teacher/qwen3_4b.yaml
+  - ../train/fast_lora.yaml
+  - ../decode/greedy.yaml
+  - ../submit/default.yaml
+
+experiment:
+  name: fast_sft_qwen3_4b_answer_only
+  track: baseline_sft
+
+evaluation:
+  repeat_count: 2
+  max_examples: 128

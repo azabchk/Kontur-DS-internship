@@ -1,0 +1,11 @@
+teacher:
+  model_id: Qwen/Qwen3-4B-Instruct-2507
+  source_split: train
+  source_limit:
+  batch_size: 4
+  max_new_tokens: 96
+  temperature: 0.0
+  top_p: 1.0
+  num_return_sequences: 1
+  use_4bit: true
+  trust_remote_code: false

@@ -1,0 +1,8 @@
+decode:
+  max_new_tokens: 96
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0
+  n_samples: 1
+  selection_strategy: first_valid
+  batch_size: 4
